@@ -16,10 +16,10 @@ app = FastAPI(title="Image to PDF Converter")
 # Add CORS middleware
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "*"],  # Specify localhost for local dev
-    allow_credentials=False,  # Set to False when using "*"
-    allow_methods=["*"], 
-    allow_headers=["*"], 
+    allow_origins=["*"],  # Only frontend origin
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 @app.get("/")
